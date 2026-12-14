@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "CampusAssist": {
+      "serverUrl": "http://localhost:80/mcp"
+    }
+  }
+}
