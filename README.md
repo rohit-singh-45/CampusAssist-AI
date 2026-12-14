@@ -108,8 +108,7 @@ CampusAssist-AI/
 
 ```bash
 
-git clone https://github.com/YOUR\_USERNAME/CampusAssist-AI.git
-
+git clone https://github.com/rohit-singh-45/CampusAssist-AI.git
 cd CampusAssist-AI
 
 ```
